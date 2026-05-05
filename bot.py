@@ -310,7 +310,7 @@ def push_to_github(html: str, filename: str) -> str | None:
             "branch":  GITHUB_BRANCH,
         }
         requests.put(api, headers=hdrs, json=body, timeout=15).raise_for_status()
-        return f"https://{GITHUB_OWNER}.github.io/{GITHUB_REPO}/{filename}"
+        return f"https://listtruyen.pages.dev/{filename}"
     except Exception as e:
         logger.error(f"GitHub lỗi: {e}")
         return None
